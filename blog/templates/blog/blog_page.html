@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load static %}
+{% load wagtailcore_tags %}
+
+{% block content %}
+<div class="prose">
+<h2>{{ page.title }}</h2>
+
+<p>{{ page.body|richtext }}</p>
+</div>
+{% endblock %}

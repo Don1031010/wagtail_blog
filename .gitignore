@@ -1,0 +1,45 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+
+# --- Virtualenvs ---
+.venv/
+venv/
+env/
+
+# --- Django / Wagtail ---
+db.sqlite3
+
+# User uploads (Wagtail media). Keep out of git.
+media/
+
+# Collected static files (recreated by collectstatic)
+staticfiles/
+
+# Logs
+*.log
+
+# (RECOMMENDED) Keep migrations in git. If you truly want to ignore them while prototyping, uncomment below:
+# */migrations/
+# !*/migrations/__init__.py
+
+# --- Node / tooling ---
+node_modules/
+
+# --- Test / cache ---
+.pytest_cache/
+.coverage
+.coverage.*
+.cache/
+htmlcov/
+
+# --- Editors / OS ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# --- Env / secrets (if present) ---
+.env
+.env.*
